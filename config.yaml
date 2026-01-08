@@ -1,0 +1,10 @@
+app:
+  name: Tasky API
+  # NOTE: README references 8000, but this is 5000
+  port: 5000
+features:
+  - search
+  - soft_delete
+logging:
+  level: info
+  format: pretty
