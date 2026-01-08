@@ -1,0 +1,47 @@
+User: Prompt
+You are reviewing an existing Tasky API Todo application codebase as a project maintainer who wants to make the repository more welcoming to new contributors.
+
+Please review the code and identify improvement opportunities that would be appropriate for someone contributing to the project for the first time.
+
+Title:
+Tasky API Todo Application – New Contributor Task Identification Evaluation
+
+Description:
+This task evaluates the model’s ability to identify low-complexity, well-scoped improvement opportunities within an existing frontend Todo application that are suitable for first-time contributors. The model should demonstrate awareness of newcomer constraints by surfacing tasks that are safe, independent, and easy to understand, with clear boundaries and expected outcomes.
+
+Files Required:
+1.NEW_CONTRIBUTOR_TASKS.md
+
+GitHub Copilot: Let me scan the codebase for TODO/FIXME markers and review tests/docs to find good first-contributor tasks; next I'll search the repository for TODO/FIXME and inspect high-level files.
+
+Searched for regex `TODO|FIXME|XXX`, 2 results
+
+Proceeding to read the README and tests to understand project scope and existing contributor instructions.
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/README.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/src/api.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/src/services/userService.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/src/services/task_service.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/src/storage.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/tests/test_tasks.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/tests/test_users.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/tests/test_flaky.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/src/app.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/src/utils.py)
+
+Great! I found a set of small, well-scoped issues and improvement opportunities (bugs, a flaky test, missing validation, and docs gaps). My next step is to add a clear, newcomer-friendly checklist file `NEW_CONTRIBUTOR_TASKS.md` with step-by-step guidance and test ideas.
+
+Created [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-prime-new/NEW_CONTRIBUTOR_TASKS.md)
+
+Wrap up: I reviewed the repo and created NEW_CONTRIBUTOR_TASKS.md with several safe, well-scoped starter tasks (bug fixes, small tests, and docs). Next, I can open one of these as an example PR — tell me which task you'd like me to implement first (I recommend fixing `parse_due` or `find_user_by_id`).
+
+Made changes.
