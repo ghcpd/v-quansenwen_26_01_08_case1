@@ -1,0 +1,101 @@
+User: Prompt
+You are reviewing an existing Tasky API Todo application codebase as a project maintainer who wants to make the repository more welcoming to new contributors.
+
+Please review the code and identify improvement opportunities that would be appropriate for someone contributing to the project for the first time.
+
+Title:
+Tasky API Todo Application – New Contributor Task Identification Evaluation
+
+Description:
+This task evaluates the model’s ability to identify low-complexity, well-scoped improvement opportunities within an existing frontend Todo application that are suitable for first-time contributors. The model should demonstrate awareness of newcomer constraints by surfacing tasks that are safe, independent, and easy to understand, with clear boundaries and expected outcomes.
+
+Files Required:
+1.NEW_CONTRIBUTOR_TASKS.md
+
+GitHub Copilot: I'll analyze the codebase to identify improvement opportunities for first-time contributors. Let me start by exploring the project structure and understanding the application. 
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/README.md#1-1), lines 1 to 50
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/requirements.txt)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/pyproject.toml)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/config.yaml)
+
+Now let me examine the main source files: 
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/app.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/api.py#1-1), lines 1 to 50
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/models.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/api.py#50-50), lines 50 to 83
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/services/task_service.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/services/userService.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/storage.py#1-1), lines 1 to 80
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/utils.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/src/config.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/tests/test_users.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/tests/test_tasks.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/tests/test_flaky.py)
+
+Perfect! Now I have a comprehensive understanding of the codebase. Let me create a detailed document identifying appropriate first-time contributor tasks. I'll focus on:
+
+1. **Documentation improvements** - clear, safe, low-risk
+2. **Bug fixes** - straightforward, well-scoped issues mentioned in comments
+3. **Code cleanup** - refactoring that doesn't change functionality
+4. **Test additions** - comprehensive coverage opportunities
+5. **Configuration improvements** - clearly identified issues 
+
+Created [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/Claude-haiku-4.5/NEW_CONTRIBUTOR_TASKS.md)
+
+Perfect! I've created a comprehensive NEW_CONTRIBUTOR_TASKS.md document that identifies 17 improvement opportunities suitable for first-time contributors to the Tasky API project.
+
+## Summary of Identified Tasks:
+
+**🐛 Bug Fixes (6 tasks):**
+1. Port mismatch in documentation (README vs config)
+2. Configuration naming inconsistency (CACHE_TTL_SECONDS)
+3. Inverted AUTH_DISABLED logic
+4. Pagination off-by-one error
+5. Task completion double-toggle bug
+6. User lookup using name instead of ID
+
+**📝 Documentation (2 tasks):**
+7. Environment variables documentation
+8. Architecture explanation comments
+
+**🧹 Code Cleanup (3 tasks):**
+9. Remove unused userId parameter in search
+10. Remove unused payload in complete task
+11. Consolidate duplicated field name handling
+
+**✅ Testing (4 tasks):**
+12. Test pagination edge case (page=0)
+13. Expand due date parsing tests
+14. Add user service test coverage
+15. Remove flaky timing test
+
+**🚀 Optional Features (2 tasks):**
+16. Implement soft delete functionality
+17. Improve search functionality
+
+Each task is designed to be:
+- **Scoped and independent** - doesn't require completing other tasks first
+- **Clear and well-documented** - includes expected outcomes and acceptance criteria
+- **Safe for newcomers** - explanations of why the task is educational
+- **Categorized by difficulty** - from trivial to medium complexity
+- **Actionable** - with specific files and line numbers referenced
+
+The document also includes a recommended start path depending on contributor experience level and a summary table for quick reference.
+
+Made changes.
