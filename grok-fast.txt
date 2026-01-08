@@ -1,0 +1,79 @@
+User: Prompt
+You are reviewing an existing Tasky API Todo application codebase as a project maintainer who wants to make the repository more welcoming to new contributors.
+
+Please review the code and identify improvement opportunities that would be appropriate for someone contributing to the project for the first time.
+
+Title:
+Tasky API Todo Application – New Contributor Task Identification Evaluation
+
+Description:
+This task evaluates the model’s ability to identify low-complexity, well-scoped improvement opportunities within an existing frontend Todo application that are suitable for first-time contributors. The model should demonstrate awareness of newcomer constraints by surfacing tasks that are safe, independent, and easy to understand, with clear boundaries and expected outcomes.
+
+Files Required:
+1.NEW_CONTRIBUTOR_TASKS.md
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/README.md#1-1), lines 1 to 50
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/README.md#51-51), lines 51 to 53
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/app.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/api.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/models.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/services/task_service.py#1-1), lines 1 to 50
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/services/task_service.py#51-51), lines 51 to 75
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/services/userService.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/storage.py#1-1), lines 1 to 50
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/storage.py#51-51), lines 51 to 84
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/config.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/src/utils.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/tests/test_tasks.py#1-1), lines 1 to 50
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/tests/test_tasks.py#51-51), lines 51 to 54
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/tests/test_users.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/tests/conftest.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/pyproject.toml)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/requirements.txt)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/config.yaml)
+
+Created [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/grok-fast/NEW_CONTRIBUTOR_TASKS.md)
+
+I've reviewed the Tasky API codebase and created a comprehensive list of improvement opportunities suitable for new contributors. The NEW_CONTRIBUTOR_TASKS.md file contains 17 well-scoped tasks across different areas:
+
+- **Documentation tasks** - Fixing inconsistencies and adding missing information
+- **Code quality improvements** - Adding type hints, docstrings, and better error messages  
+- **Testing enhancements** - Adding missing test coverage
+- **Bug fixes** - Addressing known issues like pagination and validation bugs
+- **Feature implementations** - Completing partially implemented features like soft delete
+- **Configuration improvements** - Unifying and documenting config handling
+
+Each task includes:
+- Difficulty rating (Very Easy to Medium)
+- Specific files to modify
+- Clear description of what needs to be done
+- Expected outcomes
+- Independence from other tasks
+
+The tasks are designed to be:
+- **Safe** - Low risk of breaking existing functionality
+- **Independent** - Can be worked on without conflicting with other changes
+- **Educational** - Teach different aspects of web development (API design, testing, documentation)
+- **Impactful** - Provide real value to the project
+
+This should make the repository much more welcoming to first-time contributors by giving them clear, achievable goals that help improve the codebase while learning.
+
+Made changes.
