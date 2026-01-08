@@ -1,0 +1,81 @@
+User: Prompt
+You are reviewing an existing Tasky API Todo application codebase as a project maintainer who wants to make the repository more welcoming to new contributors.
+
+Please review the code and identify improvement opportunities that would be appropriate for someone contributing to the project for the first time.
+
+Title:
+Tasky API Todo Application – New Contributor Task Identification Evaluation
+
+Description:
+This task evaluates the model’s ability to identify low-complexity, well-scoped improvement opportunities within an existing frontend Todo application that are suitable for first-time contributors. The model should demonstrate awareness of newcomer constraints by surfacing tasks that are safe, independent, and easy to understand, with clear boundaries and expected outcomes.
+
+Files Required:
+1.NEW_CONTRIBUTOR_TASKS.md
+
+GitHub Copilot: Proceeding to scan the codebase for TODOs, FIXMEs, and other newcomer-friendly opportunities; next I'll open key files and tests to identify easy, well-scoped tasks.
+
+Searched for regex `TODO|FIXME|TBD|hack|typo|add tests|add test|write test|docs|documentation|README|contributing|issue`, 7 results
+
+Let me open the README and core source files to get context and verify inconsistency and newcomer task suitability.
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/README.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/config.yaml)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/src/config.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/src/api.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/src/services/task_service.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/src/storage.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/src/services/userService.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/src/utils.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/tests/test_tasks.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/tests/test_users.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-secondary/tests/test_flaky.py)
+
+Perfect! I found a number of small, safe tasks (docs fixes, tiny bug fixes, and weak tests) that are great for first-time contributors; my next step is to add `NEW_CONTRIBUTOR_TASKS.md` listing those tasks with context and acceptance criteria.I'm going to add `NEW_CONTRIBUTOR_TASKS.md` listing curated newcomer tasks and acceptance criteria; next I'll create the file.
+
+Using "Apply Patch"
+
+
+```
+
+```
+Perfect! NEW_CONTRIBUTOR_TASKS.md is added with 10 starter tasks; my next step is to convert selected tasks into GitHub issues and prepare starter PRs if you'd like—tell me which ones to prioritize.## Done ✅
+
+I added **NEW_CONTRIBUTOR_TASKS.md** at the repo root with a curated list of small, well-scoped tasks appropriate for first-time contributors.
+
+---
+
+## Summary — What I added 🔧
+- **File:** NEW_CONTRIBUTOR_TASKS.md  
+- **Contents:** 10 small tasks (docs fixes, tiny bug fixes, tests, and one docs-only task) with:
+  - problem description  
+  - files to edit  
+  - acceptance criteria  
+  - suggested labels (e.g., **good-first-issue**, **tests**, **docs**)  
+- Example tasks: README port mismatch, AUTH env var semantics, email validation, storage user lookup bug, pagination fixes, idempotent complete endpoint, tests to remove flaky timing, and a CONTRIBUTING.md task.
+
+---
+
+## Recommended next steps (pick any) 🎯
+1. Convert selected entries into GitHub issues (I can draft them).  
+2. Start with easy wins: README port fix, remove flaky test, and user lookup bug — these are low-effort and high-value.  
+3. Add tests for `parse_due`, `new_id`, and pagination afterward.
+
+---
+
+If you want, I can:
+- Draft issue templates for selected tasks, or
+- Open starter PR branches for 1–2 tasks you pick.
+
+Which tasks should I prepare issues/PRs for first?
+
+Made changes.
