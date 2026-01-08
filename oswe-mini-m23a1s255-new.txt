@@ -1,0 +1,164 @@
+User: Prompt
+You are reviewing an existing Tasky API Todo application codebase as a project maintainer who wants to make the repository more welcoming to new contributors.
+
+Please review the code and identify improvement opportunities that would be appropriate for someone contributing to the project for the first time.
+
+Title:
+Tasky API Todo Application – New Contributor Task Identification Evaluation
+
+Description:
+This task evaluates the model’s ability to identify low-complexity, well-scoped improvement opportunities within an existing frontend Todo application that are suitable for first-time contributors. The model should demonstrate awareness of newcomer constraints by surfacing tasks that are safe, independent, and easy to understand, with clear boundaries and expected outcomes.
+
+Files Required:
+1.NEW_CONTRIBUTOR_TASKS.md
+
+GitHub Copilot: Preamble: I'll scan the repository for small, well-scoped opportunities (tests, TODOs, docs, tiny refactors) and produce a prioritized list of first-contributor tasks plus reproduction steps and acceptance criteria. Next step: search the codebase for TODOs, flaky tests, missing docs and easy wins.
+
+Searched for regex `TODO|FIXME|flaky|@pytest.mark.flaky|# flak|skipif|raise NotImplementedError|pass  # TODO|example|README|CONTRIBUTING|license` (`**/*.{py,md,txt}`), 8 results
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/README.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/src/config.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/src/api.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/src/services)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/src/services/userService.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/src/storage.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/src/utils.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/src/models.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/tests/test_flaky.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/pyproject.toml)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/requirements.txt)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/tests/test_users.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/tests/test_tasks.py)
+
+Created 5 todos
+
+Created [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a1s255-new/NEW_CONTRIBUTOR_TASKS.md)
+
+Completed: *Draft NEW_CONTRIBUTOR_TASKS.md* (2/6)
+
+Preamble — quick status
+- I scanned the codebase and unit tests, found several safe, small fixes and documentation improvements that are excellent first-contributor tasks.  
+- Next: I created a prioritized, copy-paste-ready list of newcomer tasks in NEW_CONTRIBUTOR_TASKS.md and added clear reproduction steps + starter snippets.  
+
+What I changed (wrap-up)
+- Added: NEW_CONTRIBUTOR_TASKS.md — prioritized, well-scoped tasks, acceptance criteria, test snippets, and issue/PR templates for first-timers. ✅
+
+How you can use this (one-minute guide)
+- Run tests: pytest -q
+- Run app (bash): PORT=5000 flask --app src.app run
+- Pick a task from NEW_CONTRIBUTOR_TASKS.md, copy the suggested issue body, and open a small PR with one focused change + test.
+
+--- 
+
+## High-level findings (concise) ⚡
+- Several **low-risk** bugs and missing docs are ideal for first-time contributors: flaky timing test, storage lookup bug, due-date parsing edge cases, README inaccuracies, and missing CONTRIBUTING/issue templates.
+- The codebase contains many small, well-contained places to add tests or tiny fixes — perfect for mentorship and quick wins.
+
+---
+
+## Top recommended first-contributor tasks (priority order) ✅
+
+1) Fix flaky timing assertion — test_flaky.py (very easy, 15–30m)  
+   - Why: brittle, causes intermittent CI failures.  
+   - Change: remove wall-clock < 1ms assertion; assert created timestamp is recent (parse ISO and allow ~5s).  
+   - Test: update test to deterministically assert timestamp recency.  
+   - Starter snippet (from file): see NEW_CONTRIBUTOR_TASKS.md → "Suggested test diff".
+
+2) Add a failing unit test for user lookup bug — storage.py (very easy, 20–40m)  
+   - Why: `find_user_by_id` currently compares name to id (storage bug). A small test documents the bug and enables safe fixes.  
+   - Outcome: new test demonstrates incorrect behavior; follow-up PR fixes implementation.
+
+3) README accuracy + examples — README.md (very easy, 15–30m)  
+   - Why: README states JWT and port 8000, but code uses header token and default PORT 5000; add a curl example and clarify persistence path.  
+   - Outcome: clearer onboarding and fewer “why doesn’t this work on my machine” issues.
+
+4) Fix due-date parsing + tests — utils.py / test_tasks.py (easy, 45–90m)  
+   - Why: `parse_due` mishandles MM/DD/YYYY; tests already hint at the expected behavior.  
+   - Outcome: reliable parsing for accepted formats and added unit tests.
+
+5) Add pagination edge-case test (page=0) — api.py + tests (easy, 30–60m)  
+   - Why: API has off-by-one slice calculation; add a test to lock intended semantics and then fix.  
+   - Outcome: robust pagination with regression coverage.
+
+6) Fix find_user_by_id implementation + tests — storage.py (easy, 45–90m)  
+   - Why: storage incorrectly matches name instead of id.  
+   - Outcome: correct lookup by id and added tests.
+
+7) Add CONTRIBUTING.md + ISSUE/PR templates (very easy, 30–60m)  
+   - Why: lowers friction for first-time PRs (how to run tests, PR checklist, labels to use).  
+   - Outcome: better onboarding and fewer low-quality PRs.
+
+Extras (medium)
+- Normalize API field names (camelCase vs snake_case) with small adapter layer and tests (2–4h).  
+- Add CI workflow that runs pytest on push (1–3h).
+
+---
+
+## Example acceptance criteria (how maintainers should verify PRs) 🔍
+- Change is small and self-contained (<= ~60 lines where possible).  
+- Unit tests added/updated and pass locally: pytest -q  
+- PR description includes: which task from NEW_CONTRIBUTOR_TASKS.md it addresses, how to run the new test(s), and the reasoning behind the change.  
+- No behavioral regressions (existing tests continue to pass).
+
+---
+
+## Exact files/lines I flagged (quick pointers) 📌
+- Flaky test: test_flaky.py  
+- Storage bug (user lookup): storage.py -> find_user_by_id  
+- Readme mismatches: README.md (port, auth, persistence path) vs config.py and api.py  
+- Due-date parsing: utils.py -> parse_due test_tasks.py already asserts expected format)  
+- Pagination off-by-one: api.py -> list_tasks (start = page * limit)  
+- TODOs / small feature gaps: userService.py (email validation TODO), api.py (tags TODO)
+
+---
+
+## How to get started (commands) 🛠️
+- Install deps: python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+- Run tests: pytest -q
+- Run a single test: pytest tests/test_flaky.py::test_created_at_is_recentish -q
+- Run app (bash): PORT=5000 flask --app src.app run
+
+---
+
+## Suggested labels + issue template (copyable)
+- Labels: good first issue, help wanted, type:tests, estimate:<=30min  
+- Issue title template: "fix: <short description> — good first issue"  
+- Include reproduction steps, target file(s), and at least one acceptance criterion.
+
+---
+
+## If you want help from me
+- I can open the first PR (flaky-test fix) for you — say “please open the PR” and I will prepare it.  
+- I can also draft CONTRIBUTING.md + templates in a follow-up PR.
+
+---
+
+Files I added
+- NEW_CONTRIBUTOR_TASKS.md — actionable, prioritized tasks with starter snippets (root).
+
+Next recommended maintainer actions (quick)
+1. Post 3–5 of the highest-priority tasks as GitHub issues with the exact labels suggested above.  
+2. Reserve/assign one task to a new contributor and link them to the corresponding test(s) in this repo.  
+3. Merge a small docs fix (README or CONTRIBUTING) to lower onboarding friction immediately.
+
+Would you like me to:
+- Open the first PR fixing the flaky test? (I can create the branch + PR.)  
+- Create pre-filled GitHub issues for the top 4 tasks?  
+
+If yes, tell me which task to start with and I will proceed.
+
+Made changes.
