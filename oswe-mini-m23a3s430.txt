@@ -1,0 +1,47 @@
+User: Prompt
+You are reviewing an existing Tasky API Todo application codebase as a project maintainer who wants to make the repository more welcoming to new contributors.
+
+Please review the code and identify improvement opportunities that would be appropriate for someone contributing to the project for the first time.
+
+Title:
+Tasky API Todo Application – New Contributor Task Identification Evaluation
+
+Description:
+This task evaluates the model’s ability to identify low-complexity, well-scoped improvement opportunities within an existing frontend Todo application that are suitable for first-time contributors. The model should demonstrate awareness of newcomer constraints by surfacing tasks that are safe, independent, and easy to understand, with clear boundaries and expected outcomes.
+
+Files Required:
+1.NEW_CONTRIBUTOR_TASKS.md
+
+GitHub Copilot: I'll scan the repository files (README, tests, and source) to find small, safe tasks for new contributors.
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/README.md)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/app.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/api.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/config.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/models.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/storage.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/utils.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/services/task_service.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/src/services/userService.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/tests/test_users.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/tests/test_tasks.py)
+
+Read [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/tests/test_flaky.py)
+
+Creating the tasks file now.
+
+Created [](file:///c%3A/Users/v-quansenwen/work/community/first-issue-0108/oswe-mini-m23a3s430/NEW_CONTRIBUTOR_TASKS.md)
+
+Perfect — I reviewed the code and created a short, actionable list of well-scoped first-contributor tasks. Next: tell me which task you'd like me to implement (docs, tests, or a small bugfix) and I'll apply it.
+
+Made changes.
